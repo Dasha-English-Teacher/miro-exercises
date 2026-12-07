@@ -1,1 +1,49 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Put it into words | English with Dasha</title><link rel="stylesheet" href="style.css"><header><img src="banner.webp" alt="Watercolour books, leaves and a globe"><nav><strong>ENGLISH WITH DASHA</strong><a href="index.html" class="">01 Introduction</a><a href="meaning.html" class="">02 Clarify the meaning</a><a href="practice.html" class="">03 Practice</a><a href="production.html" class="active">04 Production</a></nav></header><style>blockquote{margin:14px 0;padding:14px 18px;background:#e6ede1;border-left:4px solid #17624b;border-radius:0 9px 9px 0}label{display:block;font-weight:600;margin:12px 0 6px}</style><main><div class="eyebrow">C1 GRAMMAR / DARE</div><h1>Put it into words</h1><p class="muted">Complete all four writing tasks. Write 30–60 words for each situation. Focus on using dare naturally and accurately.</p><section class="card task"><span class="pill">Writing 01 · Personal reflection</span><h2>A moment of hesitation</h2><div>Think of a time when you were afraid to disagree with someone. Who was it? What did you disagree about? Why did you stay silent? How did you feel afterwards?</div><p><strong>Target language:</strong> didn’t dare (to) + verb / dared not + verb</p><label for="draft1">Your response</label><textarea id="draft1" placeholder="I remember a time when…" style="min-height:130px"></textarea><p class="muted count" aria-live="polite">0 words</p><div class="actions"><button class="save">Save my draft</button></div><p class="status muted" aria-live="polite"></p></section><section class="card task"><span class="pill">Writing 02 · Message to a friend</span><h2>Truth or dare?</h2><div>Invent a fun, harmless challenge for a friend. Write a short message challenging them to do it. Explain the rules and why you think it would be fun.</div><p><strong>Target language:</strong> I dare you to + verb</p><label for="draft2">Your response</label><textarea id="draft2" placeholder="Hey! I’ve got a challenge for you…" style="min-height:130px"></textarea><p class="muted count" aria-live="polite">0 words</p><div class="actions"><button class="save">Save my draft</button></div><p class="status muted" aria-live="polite"></p></section><section class="card task"><span class="pill">Writing 03 · Reply to a colleague</span><h2>You crossed the line</h2><div>Imagine that a colleague has shared your private message in a work group chat without your permission. When you confront them, they reply: <blockquote>“Oh, come on! You’re being ridiculous. It was just a joke. Everyone has already seen it anyway.”</blockquote>Write a direct reply expressing your outrage. Explain why their behaviour is unacceptable, ask them to remove the message and clearly state what you expect from them in the future.</div><p><strong>Target language:</strong> How dare you + bare infinitive!</p><label for="draft3">Your response</label><textarea id="draft3" placeholder="How dare you…" style="min-height:130px"></textarea><p class="muted count" aria-live="polite">0 words</p><div class="actions"><button class="save">Save my draft</button></div><p class="status muted" aria-live="polite"></p></section><section class="card task"><span class="pill">Writing 04 · Message to a friend</span><h2>I had a feeling</h2><div>Think of a time when you made an assumption that later turned out to be true. Write to a friend about what happened. Include what you said or thought at the time, what made you suspect it and how you found out you were right. Use the expression in a direct quote to recreate your original assumption.</div><p><strong>Target language:</strong> I dare say + clause</p><label for="draft4">Your response</label><textarea id="draft4" placeholder="I had a feeling that…" style="min-height:130px"></textarea><p class="muted count" aria-live="polite">0 words</p><div class="actions"><button class="save">Save my draft</button></div><p class="status muted" aria-live="polite"></p></section><section class="card"><h2>Self-check</h2><p>□ Did I use <em>to</em> after the person I challenged?<br>□ Did I use the past form correctly?<br>□ Did I avoid <em>to</em> after <em>How dare you</em>?<br>□ Did I use <em>I dare say</em> to express probability rather than certainty?</p><button id="download">Download all my writing</button></section></main><footer>English with Dasha · @dasha_kim.eng</footer><script>const tasks=[...document.querySelectorAll('.task')];tasks.forEach((t,i)=>{const d=t.querySelector('textarea'),w=t.querySelector('.count'),s=t.querySelector('.status'),key='dare-writing-task-'+(i+1);try{d.value=localStorage.getItem(key)||''}catch(e){}function count(){w.textContent=(d.value.trim()?d.value.trim().split(/\s+/).length:0)+' words'}d.addEventListener('input',count);count();t.querySelector('.save').onclick=()=>{try{localStorage.setItem(key,d.value);s.textContent='Draft saved in this browser.'}catch(e){s.textContent='Browser storage unavailable. Download your writing instead.'}}});document.getElementById('download').onclick=()=>{const content=tasks.map((t,i)=>(i+1)+'. '+t.querySelector('h2').textContent+'\n'+t.querySelector('textarea').value).join('\n\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.download='my-dare-writing.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};</script></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Put it into words | English with Dasha</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-lesson-mode="written">
+<header><img src="banner.webp" alt="Watercolour books, leaves and a globe">
+<p class="brand">ENGLISH WITH DASHA</p></header>
+<style>blockquote{margin:14px 0;padding:14px 18px;background:#e6ede1;border-left:4px solid #17624b;border-radius:0 9px 9px 0}label{display:block;font-weight:600;margin:12px 0 6px}</style>
+<main><div class="eyebrow">C1 GRAMMAR / DARE</div>
+<h1>Put it into words</h1>
+<p class="muted">Complete all four writing tasks. Write 30–60 words for each situation. Focus on using dare naturally and accurately.</p>
+<section class="card task"><span class="pill">Writing 01 · Personal reflection</span>
+<h2>A moment of hesitation</h2><div>Think of a time when you were afraid to disagree with someone. Who was it? What did you disagree about? Why did you stay silent? How did you feel afterwards?</div><p><strong>Target language:</strong> didn’t dare (to) + verb / dared not + verb</p><label for="draft1">Your response</label><textarea id="draft1" data-lesson-answer="A moment of hesitation" placeholder="I remember a time when…" style="min-height:130px"></textarea>
+<p class="muted count" aria-live="polite">0 words</p>
+</section>
+<section class="card task"><span class="pill">Writing 02 · Message to a friend</span>
+<h2>Truth or dare?</h2><div>Invent a fun, harmless challenge for a friend. Write a short message challenging them to do it. Explain the rules and why you think it would be fun.</div><p><strong>Target language:</strong> I dare you to + verb</p><label for="draft2">Your response</label><textarea id="draft2" data-lesson-answer="Truth or dare?" placeholder="Hey! I’ve got a challenge for you…" style="min-height:130px"></textarea>
+<p class="muted count" aria-live="polite">0 words</p>
+</section>
+<section class="card task"><span class="pill">Writing 03 · Reply to a colleague</span>
+<h2>You crossed the line</h2><div>Imagine that a colleague has shared your private message in a work group chat without your permission. When you confront them, they reply: <blockquote>“Oh, come on! You’re being ridiculous. It was just a joke. Everyone has already seen it anyway.”</blockquote>Write a direct reply expressing your outrage. Explain why their behaviour is unacceptable, ask them to remove the message and clearly state what you expect from them in the future.</div><p><strong>Target language:</strong> How dare you + bare infinitive!</p><label for="draft3">Your response</label><textarea id="draft3" data-lesson-answer="You crossed the line" placeholder="How dare you…" style="min-height:130px"></textarea>
+<p class="muted count" aria-live="polite">0 words</p>
+</section>
+<section class="card task"><span class="pill">Writing 04 · Message to a friend</span>
+<h2>I had a feeling</h2><div>Think of a time when you made an assumption that later turned out to be true. Write to a friend about what happened. Include what you said or thought at the time, what made you suspect it and how you found out you were right. Use the expression in a direct quote to recreate your original assumption.</div><p><strong>Target language:</strong> I dare say + clause</p><label for="draft4">Your response</label><textarea id="draft4" data-lesson-answer="I had a feeling" placeholder="I had a feeling that…" style="min-height:130px"></textarea>
+<p class="muted count" aria-live="polite">0 words</p>
+</section>
+</main>
+<footer>English with Dasha · @dasha_kim.eng</footer>
+<script>
+for (const task of document.querySelectorAll('.task')) {
+  const response = task.querySelector('textarea');
+  const count = task.querySelector('.count');
+  const updateCount = () => {
+    const words = response.value.trim().match(/\S+/g) || [];
+    count.textContent = `${words.length} ${words.length === 1 ? 'word' : 'words'}`;
+  };
+  response.addEventListener('input', updateCount);
+  // The lesson room restores any saved response when the frame loads.
+  window.addEventListener('load', () => setTimeout(updateCount, 0), { once: true });
+}
+</script>
+<script src="https://dashaenglish.com/assets/report.js"></script>
+</body>
+</html>
