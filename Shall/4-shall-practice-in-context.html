@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHALL | Practice in Context</title>
+<style>
+:root{--ink:#163a30;--muted:#62756a;--accent:#38684c;--light:#eaf2e9;--line:#d9e5d8;--cream:#faf9f3;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:970px;margin:auto;padding:38px 26px 62px}
+header{padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.brand{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+h1{font:normal clamp(34px,5vw,58px)/1.1 Georgia,serif;margin:14px 0 10px;letter-spacing:-.03em}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0 0 10px}
+h3{font-size:18px;line-height:1.35;margin:0 0 8px}
+p{margin:0}
+.lead,.instructions{color:var(--muted)}
+section{margin-top:38px}
+.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:21px;box-shadow:0 4px 14px #15332108}
+.panel{margin-top:16px}
+.tablewrap{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th{text-align:left;background:var(--light);color:var(--accent);font-size:15px;padding:12px 14px;border-bottom:1px solid var(--line)}
+td{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
+th+th,td+td{border-left:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+.example{margin:15px 0 18px;background:var(--light);border-left:3px solid #83a489;border-radius:6px;padding:11px 14px;font-size:15px}
+.example b{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:16px}
+.card{display:flex;flex-direction:column;gap:9px}
+.card p{flex:1}
+label{display:block;font-size:14px;font-weight:650;margin:10px 0 6px;color:var(--accent)}
+textarea{width:100%;display:block;min-height:124px;border:1px solid #a6b9a9;border-radius:8px;padding:12px;background:#fbfcfa;color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif;resize:vertical}
+textarea::placeholder{color:#839186}
+textarea:focus{outline:2px solid #91b29a;outline-offset:1px;border-color:var(--accent)}
+.contract-answer{margin-top:16px}
+.contract-answer textarea{min-height:150px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:32px;border-top:1px solid var(--line);padding-top:20px}
+button{border:1px solid var(--line);padding:10px 16px;border-radius:7px;font:600 14px system-ui,sans-serif;color:var(--accent);background:white;cursor:pointer}
+button.primary{color:white;background:var(--accent);border-color:var(--accent)}
+button:hover{filter:brightness(.94)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.status{font-size:13px;color:var(--muted)}
+footer{font-size:12px;color:var(--muted);margin-top:22px}
+@media(max-width:640px){main{padding:24px 14px 42px}.grid{grid-template-columns:1fr}.panel,.card{padding:16px}td,th{padding:10px;font-size:14px}}
+@media print{body{background:white}main{padding:0}.actions{display:none}.card,.panel{break-inside:avoid;box-shadow:none}}
+
+.conversation{display:flex;flex-direction:column;gap:10px}
+.turn{width:91%;padding:12px 16px;border:1px solid var(--line);border-radius:11px;line-height:1.55}
+.turn.teacher{align-self:flex-start;background:var(--light);border-bottom-left-radius:3px}
+.turn.school{align-self:flex-end;background:#f5f4ee;border-bottom-right-radius:3px}
+.speaker{font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:4px}
+.contract-answer .instructions{margin-bottom:8px;font-size:14px}
+.challenge{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}
+.challenge textarea{min-height:124px}
+@media(max-width:640px){.turn{width:95%;padding:11px 12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">English with Dasha · C1 Grammar · Lesson 3</div>
+<h1>SHALL in context</h1>
+<p class="lead">Put your knowledge into practice with formal writing, everyday situations and dramatic promises.</p>
+</header>
+<section aria-labelledby="contract">
+<h2 id="contract">1. From conversation to contract</h2>
+<p class="instructions">A language school and a teacher are negotiating the terms of a fictional agreement. Read their conversation and turn the agreed terms into six formal contractual clauses. Use <strong>shall</strong> or <strong>shall not</strong> where appropriate.</p>
+<div class="panel">
+<div class="conversation" aria-label="Negotiation between the teacher and the language school">
+<div class="turn teacher"><div class="speaker">Teacher</div><p>Sometimes I may need to cancel a lesson. I'll let you know at least 24 hours beforehand, unless it's an emergency.</p></div>
+<div class="turn school"><div class="speaker">School</div><p>That's fine. If we cancel a lesson less than 12 hours before it starts, we'll still pay you for it.</p></div>
+<div class="turn teacher"><div class="speaker">Teacher</div><p>I'd also like to be paid by the fifth of each month for all the lessons I've taught in the previous month.</p></div>
+<div class="turn school"><div class="speaker">School</div><p>Of course. However, we expect you to keep our students' personal information confidential, even after you stop working with us.</p></div>
+<div class="turn teacher"><div class="speaker">Teacher</div><p>Agreed. But I'd like the school to provide all the necessary teaching materials at no extra cost to me.</p></div>
+<div class="turn school"><div class="speaker">School</div><p>Absolutely. And if either of us decides to terminate the agreement, we'll need to give the other party at least two weeks' notice.</p></div>
+</div>
+<div class="example"><b>Example from a different contract:</b> The tenant shall return all keys to the landlord no later than the final day of the tenancy.</div>
+<div class="contract-answer"><label for="clauses">Draft the six contractual clauses</label><p class="instructions">Preserve the original meaning, including deadlines, conditions and exceptions. Use formal language rather than copying the dialogue.</p><textarea id="clauses" placeholder="1.&#10;2.&#10;3.&#10;4.&#10;5.&#10;6." data-title="Six contractual clauses" style="min-height:235px"></textarea></div>
+<div class="challenge">
+<h3>Challenge: complete the agreement</h3>
+<p>The agreement is still incomplete. Identify two potential problems that have not been addressed in the conversation and draft two additional contractual clauses to prevent them.</p>
+<label for="extra-clauses">Your two additional clauses</label><textarea id="extra-clauses" placeholder="7.&#10;8." data-title="Two additional contractual clauses"></textarea>
+</div>
+</div>
+</section>
+<section aria-labelledby="situations">
+<h2 id="situations">2. Everyday situations</h2>
+<p class="instructions">Read each situation. Imagine it is happening to you. Explain the situation to the other person in your own words and ask a relevant question.</p>
+<div class="grid">
+<article class="card">
+<h3>Missed the last train</h3>
+<p>You and a friend have spent the evening in another city. You get to the station just as the last train leaves. You need to get home, but neither of you has a car.</p>
+<label for="train">What would you say?</label><textarea id="train" placeholder="Write what you would actually say…" data-title="Missed the last train"></textarea>
+</article>
+<article class="card">
+<h3>Unexpected guests</h3>
+<p>Your relatives have called to say they are on their way to your house. They will arrive in half an hour, and there is almost nothing to eat. Your partner is at home with you.</p>
+<label for="guests">What would you say?</label><textarea id="guests" placeholder="Write what you would actually say…" data-title="Unexpected guests"></textarea>
+</article>
+<article class="card">
+<h3>Locked out</h3>
+<p>You arrive home with your flatmate and realise you have both left your keys inside the flat. It is late, the landlord is not answering, and your phone battery is nearly dead.</p>
+<label for="keys">What would you say?</label><textarea id="keys" placeholder="Write what you would actually say…" data-title="Locked out"></textarea>
+</article>
+<article class="card">
+<h3>A change of plans</h3>
+<p>You and your friends have organised a picnic in the park. Everyone has brought food, but it suddenly starts pouring with rain. You still want to spend the afternoon together.</p>
+<label for="rain">What would you say?</label><textarea id="rain" placeholder="Write what you would actually say…" data-title="A change of plans"></textarea>
+</article>
+</div>
+</section>
+<section aria-labelledby="promises">
+<h2 id="promises">3. Make a solemn promise</h2>
+<p class="instructions">Step into each character’s role. Write a short, powerful promise using <strong>shall</strong> or <strong>shall not</strong>. Imagine you are speaking in front of an audience.</p>
+<div class="grid">
+<article class="card">
+<h3>The knight</h3>
+<p>You are a knight who has sworn to protect the kingdom. The people are frightened and have gathered to hear your words. Promise them that you will stand by them, even in the most difficult times.</p>
+<label for="knight">Your solemn promise</label><textarea id="knight" placeholder="Write two or three sentences…" data-title="The knight"></textarea>
+</article>
+<article class="card">
+<h3>The newly elected leader</h3>
+<p>You have just been elected to lead a country facing serious challenges. You are giving your first public speech. Make a commitment to the people and describe what you will never allow to happen under your leadership.</p>
+<label for="leader">Your solemn promise</label><textarea id="leader" placeholder="Write two or three sentences…" data-title="The newly elected leader"></textarea>
+</article>
+</div>
+</section>
+<div class="actions"><button class="primary" id="download" type="button">Download my answers</button><button id="reset" type="button">Clear answers</button><span class="status" id="status" aria-live="polite"></span></div>
+<footer>English with Dasha · Advanced modal verbs</footer>
+</main>
+<script>
+const fields=[...document.querySelectorAll('textarea')];
+const key='dasha-shall-context-v1';
+const status=document.getElementById('status');
+try{
+const saved=JSON.parse(localStorage.getItem(key)||'{}');
+fields.forEach(f=>{if(typeof saved[f.id]==='string')f.value=saved[f.id]});
+}catch(e){}
+function save(){
+try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(fields.map(f=>[f.id,f.value]))));}
+catch(e){}
+}
+fields.forEach(f=>f.addEventListener('input',save));
+document.getElementById('download').addEventListener('click',()=>{
+const output=['SHALL in context — My answers','1. From conversation to contract',...fields.slice(0,2).map(f=>f.dataset.title+'\n'+f.value.trim()),'2. Everyday situations',...fields.slice(2,6).map(f=>f.dataset.title+'\n'+f.value.trim()),'3. Make a solemn promise',...fields.slice(6).map(f=>f.dataset.title+'\n'+f.value.trim())].join('\n\n');
+const url=URL.createObjectURL(new Blob([output],{type:'text/plain;charset=utf-8'}));
+const a=document.createElement('a');a.href=url;a.download='shall-my-answers.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+status.textContent='Answers downloaded.';
+});
+document.getElementById('reset').addEventListener('click',()=>{
+if(fields.some(f=>f.value.trim())&&!confirm('Clear all your answers?'))return;
+fields.forEach(f=>f.value='');save();status.textContent='All answers cleared.';
+});
+</script>
+</body></html>

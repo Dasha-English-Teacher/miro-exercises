@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NEED | Production</title><style>
+:root{--ink:#163a30;--muted:#62756a;--accent:#38684c;--light:#eaf2e9;--line:#d9e5d8;--cream:#faf9f3;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:970px;margin:auto;padding:38px 26px 62px}
+header{padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.brand{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+h1{font:normal clamp(34px,5vw,58px)/1.1 Georgia,serif;margin:14px 0 10px;letter-spacing:-.03em}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0 0 10px}
+h3{font-size:18px;line-height:1.35;margin:0 0 8px}
+p{margin:0}
+.lead,.instructions{color:var(--muted)}
+section{margin-top:38px}
+.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:21px;box-shadow:0 4px 14px #15332108}
+.panel{margin-top:16px}
+.tablewrap{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th{text-align:left;background:var(--light);color:var(--accent);font-size:15px;padding:12px 14px;border-bottom:1px solid var(--line)}
+td{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
+th+th,td+td{border-left:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+.example{margin:15px 0 18px;background:var(--light);border-left:3px solid #83a489;border-radius:6px;padding:11px 14px;font-size:15px}
+.example b{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:16px}
+.card{display:flex;flex-direction:column;gap:9px}
+.card p{flex:1}
+label{display:block;font-size:14px;font-weight:650;margin:10px 0 6px;color:var(--accent)}
+textarea{width:100%;display:block;min-height:124px;border:1px solid #a6b9a9;border-radius:8px;padding:12px;background:#fbfcfa;color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif;resize:vertical}
+textarea::placeholder{color:#839186}
+textarea:focus{outline:2px solid #91b29a;outline-offset:1px;border-color:var(--accent)}
+.contract-answer{margin-top:16px}
+.contract-answer textarea{min-height:150px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:32px;border-top:1px solid var(--line);padding-top:20px}
+button{border:1px solid var(--line);padding:10px 16px;border-radius:7px;font:600 14px system-ui,sans-serif;color:var(--accent);background:white;cursor:pointer}
+button.primary{color:white;background:var(--accent);border-color:var(--accent)}
+button:hover{filter:brightness(.94)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.status{font-size:13px;color:var(--muted)}
+footer{font-size:12px;color:var(--muted);margin-top:22px}
+@media(max-width:640px){main{padding:24px 14px 42px}.grid{grid-template-columns:1fr}.panel,.card{padding:16px}td,th{padding:10px;font-size:14px}}
+@media print{body{background:white}main{padding:0}.actions{display:none}.card,.panel{break-inside:avoid;box-shadow:none}}
+
+.conversation{display:flex;flex-direction:column;gap:10px}
+.turn{width:91%;padding:12px 16px;border:1px solid var(--line);border-radius:11px;line-height:1.55}
+.turn.teacher{align-self:flex-start;background:var(--light);border-bottom-left-radius:3px}
+.turn.school{align-self:flex-end;background:#f5f4ee;border-bottom-right-radius:3px}
+.speaker{font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:4px}
+.contract-answer .instructions{margin-bottom:8px;font-size:14px}
+.challenge{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}
+.challenge textarea{min-height:124px}
+@media(max-width:640px){.turn{width:95%;padding:11px 12px}}
+</style></head><body><main><header><div class="brand">English with Dasha · C1 Grammar · Lesson 2</div><h1>NEED in real life</h1><p class="lead">Use ordinary and semi-modal need to communicate meaning, not just complete a grammar pattern.</p></header><section><h2>1. The conference that went wrong</h2><p class="instructions">You organised a conference. Read what actually happened, then write a short debrief to your team: explain what was necessary, what was done unnecessarily, and what the team avoided doing.</p>
+<div class="panel"><div class="tablewrap"><table><thead><tr><th>What happened</th><th>What you found out</th></tr></thead><tbody>
+<tr><td>The team printed 100 programmes.</td><td>Every participant already had a digital programme.</td></tr>
+<tr><td>You booked an extra meeting room.</td><td>The second workshop was cancelled before the event.</td></tr>
+<tr><td>You planned to hire a photographer but decided not to.</td><td>A volunteer offered to take photographs.</td></tr>
+<tr><td>You considered ordering a second delivery of food but did not.</td><td>There was already enough for everyone.</td></tr>
+<tr><td>You checked everyone's registration.</td><td>Access was restricted to registered attendees.</td></tr>
+</tbody></table></div><label for="debrief">Your debrief (5–7 sentences)</label><textarea id="debrief" data-title="Conference debrief" placeholder="Write a message to your team…"></textarea></div></section>
+<section><h2>2. Help a friend prepare</h2><p class="instructions">A friend is about to spend a weekend in your city for the first time. They are anxious about preparations and have sent you this message. Write a helpful reply explaining what is essential, what is optional, and what they can stop worrying about. Use different forms of need where natural.</p>
+<div class="panel"><div class="turn teacher"><div class="speaker">Friend</div><p>“I’ve been making lists all morning! I’m thinking of bringing a huge suitcase, printing every booking confirmation, buying a travel pass before I arrive and booking a restaurant for every meal. I also don’t know what the weather will be like or how I’ll get from the station. Am I overthinking this?”</p></div><label for="friend">Your reply (5–7 sentences)</label><textarea id="friend" data-title="Reply to a friend" placeholder="Write what you would actually say…"></textarea></div></section>
+<section><h2>3. Looking back</h2><p class="instructions">Think of a real experience: a trip, a work project, a celebration or an important appointment. Tell a partner about what happened. Then write a short reflection.</p><div class="grid">
+<article class="card"><h3>Time or effort wasted</h3><p>What did you do that turned out to be unnecessary? How did you find out, and what would you do differently next time?</p><label for="waste">Your experience</label><textarea id="waste" data-title="Time or effort wasted" placeholder="Tell your story…"></textarea></article>
+<article class="card"><h3>A problem you avoided</h3><p>What were you initially planning to do, but eventually did not have to do? What changed? What was actually necessary?</p><label for="avoided">Your experience</label><textarea id="avoided" data-title="A problem you avoided" placeholder="Tell your story…"></textarea></article>
+</div></section><div class="actions"><button class="primary" id="download">Download my answers</button><button id="reset">Clear answers</button><span class="status" id="status" aria-live="polite"></span></div><div class="footer">English with Dasha · Advanced modal verbs</div></main><script>const fields=[...document.querySelectorAll('textarea')],key='dasha-need-production-v1',status=document.getElementById('status');try{const saved=JSON.parse(localStorage.getItem(key)||'{}');fields.forEach(f=>{if(typeof saved[f.id]==='string')f.value=saved[f.id]})}catch(e){}function save(){try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(fields.map(f=>[f.id,f.value]))))}catch(e){}}fields.forEach(f=>f.addEventListener('input',save));document.getElementById('download').onclick=()=>{const text=['NEED in real life — My answers',...fields.map(f=>f.dataset.title+'\n'+f.value.trim())].join('\n\n');const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download='need-my-answers.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Answers downloaded.'};document.getElementById('reset').onclick=()=>{if(fields.some(f=>f.value.trim())&&!confirm('Clear all answers?'))return;fields.forEach(f=>f.value='');save();status.textContent='Answers cleared.'};</script></body></html>
