@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modals for Expressing Opinions | Production</title><style>
+:root{--ink:#163a30;--muted:#62756a;--accent:#38684c;--light:#eaf2e9;--line:#d9e5d8;--cream:#faf9f3;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:970px;margin:auto;padding:38px 26px 62px}
+header{padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.brand{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+h1{font:normal clamp(34px,5vw,58px)/1.1 Georgia,serif;margin:14px 0 10px;letter-spacing:-.03em}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0 0 10px}
+h3{font-size:18px;line-height:1.35;margin:0 0 8px}
+p{margin:0}
+.lead,.instructions{color:var(--muted)}
+section{margin-top:38px}
+.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:21px;box-shadow:0 4px 14px #15332108}
+.panel{margin-top:16px}
+.tablewrap{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th{text-align:left;background:var(--light);color:var(--accent);font-size:15px;padding:12px 14px;border-bottom:1px solid var(--line)}
+td{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
+th+th,td+td{border-left:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+.example{margin:15px 0 18px;background:var(--light);border-left:3px solid #83a489;border-radius:6px;padding:11px 14px;font-size:15px}
+.example b{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:16px}
+.card{display:flex;flex-direction:column;gap:9px}
+.card p{flex:1}
+label{display:block;font-size:14px;font-weight:650;margin:10px 0 6px;color:var(--accent)}
+textarea{width:100%;display:block;min-height:124px;border:1px solid #a6b9a9;border-radius:8px;padding:12px;background:#fbfcfa;color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif;resize:vertical}
+textarea::placeholder{color:#839186}
+textarea:focus{outline:2px solid #91b29a;outline-offset:1px;border-color:var(--accent)}
+.contract-answer{margin-top:16px}
+.contract-answer textarea{min-height:150px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:32px;border-top:1px solid var(--line);padding-top:20px}
+button{border:1px solid var(--line);padding:10px 16px;border-radius:7px;font:600 14px system-ui,sans-serif;color:var(--accent);background:white;cursor:pointer}
+button.primary{color:white;background:var(--accent);border-color:var(--accent)}
+button:hover{filter:brightness(.94)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.status{font-size:13px;color:var(--muted)}
+footer{font-size:12px;color:var(--muted);margin-top:22px}
+@media(max-width:640px){main{padding:24px 14px 42px}.grid{grid-template-columns:1fr}.panel,.card{padding:16px}td,th{padding:10px;font-size:14px}}
+@media print{body{background:white}main{padding:0}.actions{display:none}.card,.panel{break-inside:avoid;box-shadow:none}}
+
+.conversation{display:flex;flex-direction:column;gap:10px}
+.turn{width:91%;padding:12px 16px;border:1px solid var(--line);border-radius:11px;line-height:1.55}
+.turn.teacher{align-self:flex-start;background:var(--light);border-bottom-left-radius:3px}
+.turn.school{align-self:flex-end;background:#f5f4ee;border-bottom-right-radius:3px}
+.speaker{font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:4px}
+.contract-answer .instructions{margin-bottom:8px;font-size:14px}
+.challenge{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}
+.challenge textarea{min-height:124px}
+@media(max-width:640px){.turn{width:95%;padding:11px 12px}}
+</style></head><body><main><header><div class="brand">English with Dasha · C1 Grammar · Lesson 4</div><h1>Express your opinion</h1><p class="lead">Use the modal structures from the lesson to express nuanced, convincing opinions in context.</p></header>
+<section><h2>1. What is going on?</h2><p class="instructions">Imagine you are discussing these situations with a friend. Use the evidence to offer a plausible explanation or make a prediction. Be careful not to present your guesses as facts.</p><div class="grid">
+<article class="card"><h3>The unanswered message</h3><p>A colleague who usually replies within minutes has not answered your message all day. They mentioned having an important meeting this morning, and their online status is still unavailable.</p><label for="message">What do you think?</label><textarea id="message" data-title="The unanswered message" placeholder="Explain your interpretation…"></textarea></article>
+<article class="card"><h3>The new café</h3><p>A café has opened near a busy train station. It has excellent reviews, a small seating area and a long queue every morning. A second café is opening nearby next month.</p><label for="cafe">What do you predict?</label><textarea id="cafe" data-title="The new café" placeholder="Explain your prediction…"></textarea></article>
+<article class="card"><h3>The unusual invitation</h3><p>Your manager has invited you to a private meeting tomorrow. Your recent performance review was excellent, and a senior position has just become available.</p><label for="meeting">What could this mean?</label><textarea id="meeting" data-title="The unusual invitation" placeholder="Explain your interpretation…"></textarea></article>
+<article class="card"><h3>The delayed journey</h3><p>You and a friend are planning to drive to another city on Friday evening. A major sporting event is taking place, road repairs are in progress, and rain is forecast.</p><label for="journey">What do you expect?</label><textarea id="journey" data-title="The delayed journey" placeholder="Explain your prediction…"></textarea></article>
+</div></section>
+<section><h2>2. Yes, but…</h2><p class="instructions">Respond to each statement. Acknowledge something valid in the other person’s argument, then explain your own position. Make your response sound diplomatic rather than dismissive.</p><div class="grid">
+<article class="card"><h3>Working from home</h3><p>“Everyone should work in the office. Remote workers are less productive.”</p><label for="remote">Your response</label><textarea id="remote" data-title="Working from home" placeholder="Respond to the argument…"></textarea></article>
+<article class="card"><h3>Online education</h3><p>“If a course isn’t face-to-face, it isn’t worth paying for.”</p><label for="education">Your response</label><textarea id="education" data-title="Online education" placeholder="Respond to the argument…"></textarea></article>
+<article class="card"><h3>Social media</h3><p>“Social media is a complete waste of time. We’d all be better off without it.”</p><label for="social">Your response</label><textarea id="social" data-title="Social media" placeholder="Respond to the argument…"></textarea></article>
+<article class="card"><h3>Artificial intelligence</h3><p>“AI makes people lazy. It should be banned in education.”</p><label for="ai">Your response</label><textarea id="ai" data-title="Artificial intelligence" placeholder="Respond to the argument…"></textarea></article>
+</div></section>
+
+<div class="actions"><button class="primary" id="download">Download my answers</button><button id="reset">Clear answers</button><span class="status" id="status" aria-live="polite"></span></div><div class="footer">English with Dasha · Advanced modal verbs</div></main><script>const fields=[...document.querySelectorAll('textarea')],key='dasha-modals-opinions-production-v1',status=document.getElementById('status');try{const saved=JSON.parse(localStorage.getItem(key)||'{}');fields.forEach(f=>{if(typeof saved[f.id]==='string')f.value=saved[f.id]})}catch(e){}function save(){try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(fields.map(f=>[f.id,f.value]))))}catch(e){}}fields.forEach(f=>f.addEventListener('input',save));document.getElementById('download').onclick=()=>{const text=['Modals for Expressing Opinions — My answers',...fields.map(f=>f.dataset.title+'\n'+f.value.trim())].join('\n\n');const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download='modals-opinions-my-answers.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Answers downloaded.'};document.getElementById('reset').onclick=()=>{if(fields.some(f=>f.value.trim())&&!confirm('Clear all answers?'))return;fields.forEach(f=>f.value='');save();status.textContent='Answers cleared.'};</script></body></html>
